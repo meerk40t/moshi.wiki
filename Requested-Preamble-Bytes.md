@@ -1,5 +1,5 @@
 During Moshibootup. Moshi-draw requests a series of 0x91 bytes of data through repeated AC01 commands. These responses are the same for my version v.4.2 moshiboard.
-
+```
 Offset(h) 00 01 02 03 04 05 06 07
 
 00000000  01 80 0E F5 E6 F8 03 24  .€.õæø.$
@@ -21,3 +21,4 @@ Offset(h) 00 01 02 03 04 05 06 07
 00000080  8E AA F1 A8 0A E6 F5 11  Žªñ¨.æõ.
 00000088  70 03 01 11 05 DA 06 10  p....Ú..
 00000090  42                       B
+```
