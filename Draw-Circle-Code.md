@@ -2,7 +2,7 @@ Standard outline code. Works in groups of five.
 
 This starts from the bottom and draws counterclockwise (if I recall correctly) a circle.
 
-The first line gives the speed as 0x13 which is 0x20 in hex.
+The first line gives the speed as 0x13 which is 20 mm/s. hex to dec 19 + 1 = 20. The value for 0x27 is unknown but always on outline trace code like this works this same way.
 
 The decoding known is that the first character decides whether there is an x or y, and the laser on off state, and somehow has a running crc of data. If giving coordinates neither nibble will be a 1, 2, 3, 4, 6, 8, 9 or C. There is no byte that overlaps these states. It is currently unknown why these states. We can tell that the second lines, 0 and 0 is special somehow. Maybe marking an offset or something. All the rest are in ?? xx xx yy yy with the control byte and then two int_16le values that give the absolute position in x and y.
 
