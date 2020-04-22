@@ -4,11 +4,11 @@ The a7xx values used before the AC01 commands are:
 
 After a finished program send:
 
-`80 ...`
+`80 84 ...`
 
 Before a program send:
 
-`96 ...`
+`96 4D...`
 
 Before a jump:
 
