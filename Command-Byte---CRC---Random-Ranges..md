@@ -10,9 +10,17 @@ After a jump / program:
 
 # Within A6 commands.
 
-Header start byte:
+Header start byte. (0x00 position)
 
 * `0A 0E 1A 1E 4A 4E 51 53 59 5A 5B 5E 71 74 79 7B`
+
+2nd Command For Jump. (0x03 position)
+
+* `00 01 03 04 09 0C 10 14 21 23 29 2B 40 44 50 54`
+
+3rd Command for Jump. (0x0A position)
+
+* `55 57 5D 5F 75 77 7D 7F 8A 8E 9A 9E CA CE DA DE`
 
 Laser On, X and Y values.
 
