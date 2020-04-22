@@ -7,3 +7,16 @@ Before a jump / program / turned on:
 
 After a jump / program:
 * `05 07 0D 0F 25 27 2D 2F 80 84 90 94 C0 C4 D0 D4`
+
+# Within A6 commands.
+
+Header start byte:
+
+`59, ...`
+
+Laser On, X and Y values.
+
+* `AA AE BA BE D5 D7 DD DF EA EE F5 F7 FA FD FE FF`
+
+Laser Off/Toggle, X and Y values.
+* `5D ...`
