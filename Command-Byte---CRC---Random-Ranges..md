@@ -23,3 +23,6 @@ Laser Off/Toggle, X and Y values.
 
 Laser UNK(likely off), Y value only.
 * `15 17 1D 1F 35 37 3D 3F 88 8C 98 9C C8 CC D8 DC`
+
+Laser Off, X value only.
+* `45 47 4D 4F 65 67 6D 6F 82 86 92 96 C2 C6 D2 D6`
