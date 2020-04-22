@@ -26,3 +26,6 @@ Laser UNK(likely off), Y value only.
 
 Laser Off, X value only.
 * `45 47 4D 4F 65 67 6D 6F 82 86 92 96 C2 C6 D2 D6`
+
+Laser On, X value only.
+* `A2 A6 B2 B6 C5 C7 CD CF E2 E5 E6 E7 ED EF F2 F6`
