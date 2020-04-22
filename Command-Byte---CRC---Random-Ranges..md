@@ -20,3 +20,6 @@ Laser On, X and Y values.
 
 Laser Off/Toggle, X and Y values.
 * `5D ...`
+
+Laser UNK(likely off), Y value only.
+* `15 17 1D 1F 35 37 3D 3F 88 8C 98 9C C8 CC D8 DC`
