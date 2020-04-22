@@ -1,5 +1,6 @@
-The a7xx values used before the AC01 commands are:
+# Within A7 commands.
 
+The a7xx values used before the AC01 commands are:
 * `A2 A6 B2 B6 C5 C7 CD CF E2 E5 E6 E7 ED EF F2 F6`
 
 Before a jump / program / turned on:
@@ -7,6 +8,9 @@ Before a jump / program / turned on:
 
 After a jump / program:
 * `05 07 0D 0F 25 27 2D 2F 80 84 90 94 C0 C4 D0 D4`
+
+Freemotor command:
+* `13 ...`
 
 # Within A6 commands.
 
