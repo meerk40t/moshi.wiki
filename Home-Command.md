@@ -11,3 +11,9 @@ c0c0
 ```
 
 If we break up the terminator bit per usual.
+
+```
+07
+2f 27 27 2f 
+2f 07
+```
