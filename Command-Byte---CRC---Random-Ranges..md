@@ -6,4 +6,4 @@ Before a jump / program / turned on:
 * `45 47 4D 4F 65 67 6D 6F 82 86 92 96 C2 C6 D2 D6`
 
 After a jump / program:
-* `05 07 0D 0F 25 27 2F 80 84 90 94 C0 C4 D0 D4 ??` (one unknown but should be 16 total)
+* `05 07 0D 0F 25 27 2D 2F 80 84 90 94 C0 C4 D0 D4`
