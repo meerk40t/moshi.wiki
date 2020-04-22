@@ -6,14 +6,20 @@ That's going to be:
 
 ```
 80
-90 90 c0 c0
-c0c0
+90 90 c0 c0 c0
+c0
 ```
 
 If we break up the terminator bit per usual.
 
 ```
 07
-2f 27 27 2f 
-2f 07
+2f 27 27 2f 2f
+07
+```
+
+```
+07
+2f 27 27 2f 2f
+07
 ```
