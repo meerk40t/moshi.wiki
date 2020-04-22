@@ -25,7 +25,7 @@ Header start byte. (0x00 position)
 
 * `00 01 03 04 09 0C 10 14 21 23 29 2B 40 44 50 54`
 
-3rd Command for Jump. (0x0A position)
+Laser Off, X and Y values. 3rd Command for Jump. (0x0A position)
 
 * `55 57 5D 5F 75 77 7D 7F 8A 8E 9A 9E CA CE DA DE`
 
@@ -36,9 +36,6 @@ Terminal Commands for Jump/Program. (last 6 bytes).
 Laser On, X and Y values.
 
 * `AA AE BA BE D5 D7 DD DF EA EE F5 F7 FA FD FE FF`
-
-Laser Off/Toggle, X and Y values.
-* `54 57 5D 5F 7D 9A 9E CA CE ?? ?? ?? ?? ?? ??` (low sample size)
 
 Laser UNK(likely off), Y value only.
 * `15 17 1D 1F 35 37 3D 3F 88 8C 98 9C C8 CC D8 DC`
