@@ -4,7 +4,7 @@ The a7xx values used before the AC01 commands are:
 
 Initial turn on greet:
 
-`45, 6F, ...`
+`45, 6F, D6...`
 
 Before a program send:
 
