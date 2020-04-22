@@ -25,3 +25,13 @@ d4 d4
 0d 25 2d 2d 05
 05 0d
 ```
+
+This might just be a command sent after bootup though. Since the timing is such that it's pretty close. Whereas the Moshi-start-open-output-dialog. Has 1 move command that says: Which is move at 20 mm/s to 1a8 1a8, which seems to be what the machine does.
+
+```
+1a 13 27 40 00
+00 8a 01 8a 01
+ca 00 00 00 00
+27 2f 2f 2f 27
+27 27
+```
