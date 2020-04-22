@@ -12,7 +12,7 @@ After a jump / program:
 
 Header start byte:
 
-`59, ...`
+* `0A 0E 1A 1E 4A 4E 51 53 59 5A 5B 5E 71 74 79 7B`
 
 Laser On, X and Y values.
 
