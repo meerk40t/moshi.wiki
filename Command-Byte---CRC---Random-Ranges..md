@@ -9,3 +9,12 @@ After a finished program send:
 Before a program send:
 
 `96 ...`
+
+Before a jump:
+
+`4D ...`
+
+After a jump:
+
+`25 ...`
+
