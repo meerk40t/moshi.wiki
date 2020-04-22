@@ -10,7 +10,7 @@ After a jump / program:
 * `05 07 0D 0F 25 27 2D 2F 80 84 90 94 C0 C4 D0 D4`
 
 Freemotor command:
-* `13 ...`
+* `08 0C 13 19 1B 1C 31 3B 48 58 5C ?? ?? ?? ?? ??` -- Low sample size.
 
 # Within A6 commands.
 
