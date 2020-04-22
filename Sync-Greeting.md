@@ -2,6 +2,10 @@ These are the early request packets from two different log connect events to the
 
 The thing to note is that *only* the initial greet packet fails a pattern seen in all the other A7 packets. Namely any A7 packet prior to an AC packet, you get [ABCEF] for the first value, and [267df] in the second. In fact, the only characters used here are A2, A6, B2, B6, C5, C7, CD, CF, E2, E5, E6, E7, ED, EF, F2, F6. The minimum number of times any one value is used is 8 and maximum is 20. And most are about 14ish but randomly distributed. This is a total of 16 different allowed values. And while there's not some bit that actually hits any of those values. It's entirely possible that the command means something depending on which range it falls into. That those 16 values out of 256 total values in a byte. mean something particular. As that would allow 16 different commands that fall into 16 different ranges. With the randomness within the range.
 
+
+![graph](https://user-images.githubusercontent.com/3302478/79954117-b4372c00-8431-11ea-88f7-ca8146470fdd.png)
+
+
 Also, note the initial greeting there that is 6F and 45 respectively is not a value that prefaces the AC01 read command.
 
 ```
@@ -422,5 +426,3 @@ b2 e5
 
 c7 c5
 ```
-
-![graph](https://user-images.githubusercontent.com/3302478/79954117-b4372c00-8431-11ea-88f7-ca8146470fdd.png)
