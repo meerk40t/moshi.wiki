@@ -12,13 +12,13 @@ Before a program send:
 
 After a finished program send:
 
-`80 84 C4 2F 07 27...`
+`80 84 C4 2F 07 27 05...`
 
 Before a jump:
 
-`4D 96 4F C2 ...`
+`4D 96 4F C2 D2 ...`
 
 After a jump:
 
-`25 C4 C0 80 84...`
+`25 C4 C0 80 84 07...`
 
